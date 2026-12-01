@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Sets the character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Helps the page display correctly on different screen sizes -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Sets the browser tab title -->
+  <title>Resilience Dungeon</title>
+
+  <!-- Connects the CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connects the JavaScript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+<!-- Main container holding the entire game -->
+  <div id="gameContainer">
+
+    <!-- Header with Game Title and Instructions button -->
+    <header>
+      <h1>Resilience Dungeon</h1>
+      <button id="instructionsBtn">How to Play</button>
+    </header>
+
+    <!-- Instructions panel (hidden until clicked or visible at start) -->
+    <section id="instructionsBox">
+      <h2>How to Play</h2>
+      <p>Use the <strong>Arrow Keys</strong> to move through the dungeon.</p>
+      <p>Battle <strong>Stress Slimes</strong>, open <strong>Treasure Chests</strong>, and make positive choices to keep your <strong>Resilience Meter</strong> high!</p>
+      <p>Reach the end of the levels to defeat the <strong>Give Up Boss</strong>.</p>
+      <button id="closeInstructionsBtn">Got It!</button>
+    </section>
+
+    <!-- Placeholder sections for upcoming MVP features -->
+    <main id="gameArea">
+      <!-- Resilience Meter will go here (Feature 2) -->
+      <div id="resilienceSection"></div>
+
+      <!-- 2D Dungeon Grid will go here (Feature 3) -->
+      <div id="dungeonGrid"></div>
+
+      <!-- Interactive Dialogue & Hint area will go here (Features 4 & 6) -->
+      <div id="dialogueSection"></div>
+    </main>
+
+  </div></body>
+</html>
