@@ -39,7 +39,18 @@
     <!-- Placeholder sections for upcoming MVP features -->
     <main id="gameArea">
       <!-- Resilience Meter will go here (Feature 2) -->
-      <div id="resilienceSection"></div>
+     <!-- Resilience Meter and Status Display -->
+      <div id="resilienceSection">
+        <p>
+          <strong>Resilience:</strong> <span id="resilienceValue">50</span> / 100
+          | <strong>Level:</strong> <span id="resilienceLevel">Steady</span>
+        </p>
+
+        <!-- Visual progress bar showing resilience -->
+        <div id="meterBackground">
+          <div id="meterFill"></div>
+        </div>
+      </div>
 
       <!-- 2D Dungeon Grid will go here (Feature 3) -->
       <div id="dungeonGrid"></div>

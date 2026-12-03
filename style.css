@@ -35,5 +35,30 @@ button {
 }
 
 button:hover {
+  /* Resilience Meter container */
+#resilienceSection {
+  background-color: #2e2e42;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Outer bar for the Resilience Meter */
+#meterBackground {
+  width: 100%;
+  height: 20px;
+  background-color: #44445a;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+/* Inner colored fill bar that changes width */
+#meterFill {
+  width: 50%;
+  height: 100%;
+  background-color: #4caf50;
+  transition: width 0.3s ease;
+}
   background-color: #574fd6;
 }
